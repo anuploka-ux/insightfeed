@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "author": "anup",
+    "text": "python is fun",
+    "likes": 12,
+    "created_at": "2026-12-16",
+    "comments": 3
+  },
+  {
+    "id": 2,
+    "author": "priya",
+    "text": "data pipelines rock",
+    "likes": 30,
+    "created_at": "2026-12-16",
+    "comments": 2
+  },
+  {
+    "id": 6,
+    "author": "sara",
+    "text": "search ranking intro",
+    "likes": 40,
+    "created_at": "2026-12-16",
+    "comments": 0
+  }
+]
