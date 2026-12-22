@@ -24,5 +24,3 @@ def dedupe(items):
             result.append(item)
     return result
 
-
-print(dedupe(["python", "sql", "python", "data", "sql", "python"]))

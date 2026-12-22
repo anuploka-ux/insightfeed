@@ -11,8 +11,7 @@ with open("data/sample_posts.csv", newline="", encoding="utf-8") as file:
             print(f"Skipping broken row: {row}")
             continue
         posts.append(row)
-        print(posts)
-        print(row)
+
 
 average = sum(post["likes"] for post in posts) / len(posts)
 print(f"Good rows: {len(posts)}")
