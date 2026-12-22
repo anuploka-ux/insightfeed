@@ -1,0 +1,12 @@
+post_id,user,text,likes
+1,anup,python is fun,12
+2,priya,data pipelines rock,30
+3,anup,sql joins explained,8
+4,rahul,machine learning basics,25
+5,priya,python for data,18
+6,sara,search ranking intro,40
+7,rahul,data quality matters,10
+8,sara,python python python,22
+9,anup,recommendation systems,35
+10,priya,embeddings are vectors,20
+11,broken,missing likes,abc
